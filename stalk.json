@@ -1,0 +1,7 @@
+{
+  "description": "Small date helpers on NSDate: construct, add, compare and format dates",
+  "license": "MIT",
+  "name": "DateKit",
+  "stalk": ">=0.5",
+  "version": "0.1.0"
+}
